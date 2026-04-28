@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "953474517956",
+    "project_id": "fishub-3bb29",
+    "storage_bucket": "fishub-3bb29.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:953474517956:android:0466aecb4099b69884f291",
+        "android_client_info": {
+          "package_name": "com.example.midterm_project_fishub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQVlskpXF0TE84iuE8Sjb6M6IDlWEpiCs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
